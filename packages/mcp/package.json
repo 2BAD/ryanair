@@ -62,11 +62,11 @@
   },
   "dependencies": {
     "@2bad/ryanair": "workspace:*",
-    "@modelcontextprotocol/sdk": "1.32.2",
+    "@modelcontextprotocol/sdk": "1.32.3",
     "zod": "4.6.7"
   },
   "devDependencies": {
-    "@modelcontextprotocol/inspector": "2.18.0"
+    "@modelcontextprotocol/inspector": "2.20.0"
   },
   "engines": {
     "node": ">=26"
